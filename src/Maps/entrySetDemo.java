@@ -10,7 +10,10 @@ public class entrySetDemo {
         var countryName = new HashMap<String, String>();
         countryName.put("India","New Delhi");
         countryName.put("USA","WDC");
-        countryName.put("France","Paris");
+        countryName.put("France","Paris"
+
+
+        );
         countryName.put("Bangladesh","Dhaka");
         approach2(countryName);
     }
@@ -29,6 +32,7 @@ public class entrySetDemo {
                System.out.println(keyed);
            }
        }
+
 
 
     }
